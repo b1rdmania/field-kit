@@ -4,6 +4,7 @@ All notable changes to field-kit are listed here. Versions follow [semantic vers
 
 ## Unreleased
 
+- Grok Bot install: paste the repo URL into a Grok Bot chat. `AGENTS.md` tells the installing agent which folder to copy. Grok Build uses the Claude Code install.
 - Allow an explicitly requested draft on assumptions through the skill entry point and plan workflow, as the brief already permits.
 - Keep the default pause for the user's answers before continuing.
 
