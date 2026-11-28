@@ -57,6 +57,16 @@ codex plugin marketplace add b1rdmania/field-kit
 
 Claude.ai or ChatGPT: upload the `skills/field-kit` folder as a skill.
 
+Grok Bot, paste this into a conversation:
+
+```
+Install the skill from https://github.com/b1rdmania/field-kit. Read the repo's AGENTS.md for instructions.
+```
+
+Check it under Settings > Plugins > Yours.
+
+Grok Build reads Claude Code plugins and skills, so the Claude Code install works there too.
+
 ## Use
 
 Say "build us an event plan for <your company>". field-kit researches the company, drafts `field/brief.md`, and asks only what it could not find: buyers, region, budget, past events, what a win is.
